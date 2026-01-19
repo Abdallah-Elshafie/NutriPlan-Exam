@@ -1,0 +1,24 @@
+.loading {
+  display:none
+}
+.area-btn{
+  transition: all .2s;
+}
+.area-btn:hover{
+background-color: #E5E7EB;
+transform: scale(1.1);
+}
+.all{
+  transition: all .2s;
+}
+.all:hover{
+background-color: #E5E7EB;
+transform: scale(1.1);
+}
+#all-btn{
+  transition: all .2s;
+}
+#all-btn{
+  background-color: #007A55;
+  color: #fff;
+}
